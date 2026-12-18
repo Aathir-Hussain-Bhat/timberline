@@ -1,0 +1,6 @@
+{
+  "name": "Timberline Plow",
+  "description": "A cozy 3D isometric snow-plowing game set in an alpine mountain village with drift combos, town clearing missions, shop upgrades, and playful synthesized sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
